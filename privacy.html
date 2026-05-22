@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — PdfPress</title>
+    <style>
+        :root {
+            --brand: #5856D6;
+            --bg: #FAFAFA;
+            --card: #FFFFFF;
+            --text: #1D1D1F;
+            --secondary: #6E6E73;
+            --border: #E5E5EA;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #1C1C1E;
+                --card: #2C2C2E;
+                --text: #F5F5F7;
+                --secondary: #A1A1A6;
+                --border: #38383A;
+            }
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        .container { max-width: 720px; margin: 0 auto; padding: 60px 24px; }
+        h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; }
+        .updated { color: var(--secondary); font-size: 0.9rem; margin-bottom: 40px; }
+        h2 { font-size: 1.25rem; font-weight: 600; margin-top: 32px; margin-bottom: 12px; }
+        p, ul { margin-bottom: 16px; color: var(--text); }
+        ul { padding-left: 24px; }
+        li { margin-bottom: 8px; }
+        a { color: var(--brand); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .back { display: inline-block; margin-bottom: 24px; font-size: 0.9rem; }
+        footer {
+            text-align: center; margin-top: 64px; color: var(--secondary); font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back">&larr; Back to PdfPress</a>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: May 22, 2026</p>
+
+        <h2>Overview</h2>
+        <p>PdfPress is a macOS utility application developed by Try Hard. We are committed to protecting your privacy. This policy explains how PdfPress handles your data.</p>
+
+        <h2>Data Collection</h2>
+        <p><strong>PdfPress does not collect, store, transmit, or share any personal data.</strong></p>
+        <ul>
+            <li>No analytics or tracking SDKs are included.</li>
+            <li>No network requests are made. The app works entirely offline.</li>
+            <li>No user accounts or login are required.</li>
+            <li>No advertising identifiers are accessed.</li>
+        </ul>
+
+        <h2>File Processing</h2>
+        <p>All PDF processing (compression, merging, splitting, conversion, watermarking, password protection) is performed entirely on your device. Your files are never uploaded to any server.</p>
+
+        <h2>Local Storage</h2>
+        <p>PdfPress stores the following data locally on your Mac:</p>
+        <ul>
+            <li><strong>Operation history:</strong> A record of operations you have performed (operation type, file names, sizes, timestamps). This data is stored in your local Application Support folder and never leaves your device. You can clear this history at any time from the Stats view.</li>
+            <li><strong>User preferences:</strong> Settings such as default compression profile, output suffix, and appearance theme. Stored via macOS UserDefaults.</li>
+        </ul>
+
+        <h2>Notifications</h2>
+        <p>PdfPress may request permission to send local notifications to inform you when long-running operations complete. This is entirely optional and can be disabled in System Settings at any time. No notification data is sent to any server.</p>
+
+        <h2>App Sandbox</h2>
+        <p>PdfPress runs in the macOS App Sandbox. It can only access files you explicitly select or drag into the app. It cannot access your files, contacts, calendars, or other data without your direct action.</p>
+
+        <h2>Third-Party Services</h2>
+        <p>PdfPress does not use any third-party services, SDKs, or frameworks that collect data. It relies exclusively on Apple system frameworks (PDFKit, AppKit, SwiftUI).</p>
+
+        <h2>Children's Privacy</h2>
+        <p>PdfPress does not collect any information from anyone, including children under 13.</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>If we update this privacy policy, we will post the revised version on this page with an updated date. Since PdfPress collects no data, changes are unlikely.</p>
+
+        <h2>Contact</h2>
+        <p>If you have questions about this privacy policy, contact us at <a href="mailto:support@tryhard.be">support@tryhard.be</a>.</p>
+
+        <footer>
+            &copy; 2026 Try Hard. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — PdfPress</title>
+    <style>
+        :root {
+            --brand: #5856D6;
+            --bg: #FAFAFA;
+            --card: #FFFFFF;
+            --text: #1D1D1F;
+            --secondary: #6E6E73;
+            --border: #E5E5EA;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #1C1C1E;
+                --card: #2C2C2E;
+                --text: #F5F5F7;
+                --secondary: #A1A1A6;
+                --border: #38383A;
+            }
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        .container { max-width: 720px; margin: 0 auto; padding: 60px 24px; }
+        h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; }
+        .subtitle { color: var(--secondary); font-size: 1.05rem; margin-bottom: 40px; }
+        h2 { font-size: 1.25rem; font-weight: 600; margin-top: 32px; margin-bottom: 12px; }
+        p { margin-bottom: 16px; }
+        a { color: var(--brand); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .back { display: inline-block; margin-bottom: 24px; font-size: 0.9rem; }
+        .contact-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 32px;
+            margin-top: 24px;
+        }
+        .contact-card h3 { font-size: 1.1rem; margin-bottom: 16px; }
+        .contact-item {
+            display: flex; align-items: center; gap: 12px;
+            padding: 12px 0; border-bottom: 1px solid var(--border);
+        }
+        .contact-item:last-child { border-bottom: none; }
+        .contact-item .label { color: var(--secondary); min-width: 80px; font-size: 0.9rem; }
+        .faq { margin-top: 40px; }
+        .faq details {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 12px;
+        }
+        .faq summary {
+            font-weight: 600; cursor: pointer; list-style: none;
+        }
+        .faq summary::-webkit-details-marker { display: none; }
+        .faq summary::before { content: "+ "; color: var(--brand); font-weight: 700; }
+        .faq details[open] summary::before { content: "- "; }
+        .faq .answer { margin-top: 12px; color: var(--secondary); }
+        footer {
+            text-align: center; margin-top: 64px; color: var(--secondary); font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back">&larr; Back to PdfPress</a>
+        <h1>Support</h1>
+        <p class="subtitle">Need help with PdfPress? We're here for you.</p>
+
+        <div class="contact-card">
+            <h3>Get in Touch</h3>
+            <div class="contact-item">
+                <span class="label">Email</span>
+                <a href="mailto:support@tryhard.be">support@tryhard.be</a>
+            </div>
+            <div class="contact-item">
+                <span class="label">Response</span>
+                <span>Within 48 hours</span>
+            </div>
+        </div>
+
+        <div class="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <details>
+                <summary>Where are my compressed/processed files saved?</summary>
+                <div class="answer">By default, PdfPress saves output files to a "PdfPress Output" folder inside your Documents directory. You can change this to a custom folder or choose to replace the original file from the Output settings in each tool.</div>
+            </details>
+
+            <details>
+                <summary>Does PdfPress upload my files to the internet?</summary>
+                <div class="answer">No. PdfPress works entirely offline. All processing happens locally on your Mac. Your files never leave your device.</div>
+            </details>
+
+            <details>
+                <summary>How do I use the Finder Quick Action?</summary>
+                <div class="answer">Right-click any PDF file in Finder, then select Quick Actions. You should see a PdfPress option that compresses the file with the default (Balanced) profile. The compressed file is saved alongside the original.</div>
+            </details>
+
+            <details>
+                <summary>Can I automate PdfPress with Shortcuts?</summary>
+                <div class="answer">Yes! PdfPress provides 7 Shortcuts actions: Compress PDF, Merge PDFs, Split PDF, PDF to Images, Images to PDF, Watermark PDF, and Protect PDF. Open Shortcuts.app and search for "PdfPress" to find them.</div>
+            </details>
+
+            <details>
+                <summary>Why is my compressed file larger than the original?</summary>
+                <div class="answer">Some PDFs are already highly optimized. In those cases, reprocessing may not reduce the size further. Try using the "Maximum" compression profile for the most aggressive compression, or use Custom mode to fine-tune DPI and quality settings.</div>
+            </details>
+
+            <details>
+                <summary>What macOS version is required?</summary>
+                <div class="answer">PdfPress requires macOS 14 (Sonoma) or later.</div>
+            </details>
+        </div>
+
+        <footer>
+            &copy; 2026 Try Hard. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
